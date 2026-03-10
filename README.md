@@ -1,5 +1,11 @@
 # Project Star Trek
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![Next.js](https://img.shields.io/badge/Next.js-14-black?style=flat-square&logo=next.js)](https://nextjs.org)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org)
+[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com)
+
 ## Description
 
 A mini narrative operating system for Star Trek: The Next Generation (TNG). This full-stack application enables ingesting TNG episode data, generating episode blueprints based on creative briefs, validating generated content, and performing vector-based search and retrieval for narrative elements.
@@ -16,6 +22,7 @@ A mini narrative operating system for Star Trek: The Next Generation (TNG). This
 ## Tech Stack
 
 ### Backend
+
 - **FastAPI**: High-performance async web framework
 - **Python 3.10+**: Core language
 - **SQLAlchemy**: ORM for database operations
@@ -23,28 +30,34 @@ A mini narrative operating system for Star Trek: The Next Generation (TNG). This
 - **Pydantic**: Data validation and settings management
 
 ### Frontend
+
 - **Next.js 14**: React framework with TypeScript
 - **React 18**: UI library
 - **TypeScript**: Type-safe JavaScript
 
 ### Infrastructure
+
 - **Docker**: Containerization
 - **Docker Compose**: Multi-service orchestration
 
 ## Installation
 
 ### Prerequisites
+
 - Docker and Docker Compose installed
 - Git
 
 ### Setup
+
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/soneeee22000/Project-Star-Trek.git
    cd Project-Star-Trek
    ```
 
 2. Start the application:
+
    ```bash
    docker compose up --build
    ```
@@ -70,7 +83,7 @@ A mini narrative operating system for Star Trek: The Next Generation (TNG). This
 # Generate a blueprint
 import requests
 
-response = requests.post("http://localhost:8000/blueprint", 
+response = requests.post("http://localhost:8000/blueprint",
                         json={"brief": "A story about Data learning emotions", "k": 8})
 blueprint = response.json()
 ```
@@ -106,7 +119,9 @@ projectstartrek/
 ## Development
 
 ### Backend Development
+
 1. Create virtual environment:
+
    ```bash
    cd backend
    python -m venv venv
@@ -120,7 +135,9 @@ projectstartrek/
    ```
 
 ### Frontend Development
+
 1. Install dependencies:
+
    ```bash
    cd frontend
    npm install
@@ -147,4 +164,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 - Inspired by Star Trek: The Next Generation
 - Built with modern AI and vector search technologies</content>
-<parameter name="filePath">c:\Siloett\projectstartrek\README.md
+  <parameter name="filePath">c:\Siloett\projectstartrek\README.md
